@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "effecthud",
+  "version": "${version}",
+  "name": "Effect HUD",
+  "description": "A movable, configurable status effect HUD.",
+  "authors": ["sulli"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.sulli.effecthud.client.EffectHudClient"],
+    "modmenu": ["de.sulli.effecthud.client.EffectHudModMenuApi"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.161.0"
+  },
+  "suggests": {
+    "modmenu": ">=21.0.3"
+  }
+}
